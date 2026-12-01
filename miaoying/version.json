@@ -6,14 +6,14 @@
       "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/app-0.2.2.zip",
       "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/app-0.2.2.zip"
     ],
-    "sha256": "21254541b044fc571f42d46931f74fe2a2567854ee21d5204b620b63e0de88c6",
-    "size": 3086037
+    "sha256": "568b097f0472d47da4c507a19ea1a44eef4aa8c0b1d2347974a7abb3852e2186",
+    "size": 3086193
   },
   "urls": [
     "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/miaoying_0.2.2_setup.exe",
     "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/miaoying_0.2.2_setup.exe"
   ],
-  "sha256": "aeb9d9de2877e570d9d1d850e2a63a0b1a418c934b247447eb79d1b8bf577b8a",
-  "size": 96262144,
+  "sha256": "b98c228c05048522d4f20267fc8fb7a9cfee5b32414ed47e808a01846887389a",
+  "size": 96260608,
   "date": "2026-12-02"
 }
