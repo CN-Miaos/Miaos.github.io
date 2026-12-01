@@ -1,11 +1,19 @@
 {
-  "version": "0.2.1",
-  "notes": "v0.2.1 更新内容：\n· 综艺、直播回放的选集显示真实期名（如「第20261123期特别加更」），不再一律写成第 N 集\n· 新增应用内更新：检测到新版本会弹一个小窗，可以点「稍后」不强制升级\n· 修复：换集偶尔停在第 0 秒、播放页切线路后错位\n· 直播源部分电视台换了新地址",
+  "version": "0.2.2",
+  "notes": "v0.2.2\r\n· 更新改走差量包：只下改动的那部分（约 3 MB），装完自动重启\r\n· 新增「公告」：左栏底部喇叭，随时回看每个版本改了什么\r\n· 新增源健康度本地打分：播放失败的源自动往后排\r\n· 设置页新增「复制诊断信息」，出问题一键复制给我",
+  "patch": {
+    "urls": [
+      "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/app-0.2.2.zip",
+      "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/app-0.2.2.zip"
+    ],
+    "sha256": "6bccacfbb92e97c08e3fcf951c18e499af12501b8f5405c97cc1610110599ef2",
+    "size": 3086049
+  },
   "urls": [
-    "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.1/miaoying_0.2.1_setup.exe",
-    "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.1/miaoying_0.2.1_setup.exe"
+    "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/miaoying_0.2.2_setup.exe",
+    "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/miaoying_0.2.2_setup.exe"
   ],
-  "sha256": "6dec1ced9922d318ec0bc197dce505285aa1f4ae6e03480f6e4aa74d1002365a",
-  "size": 96258560,
+  "sha256": "822a8776a6827801dc322e9de174e1a0ac37ba4df94c55ac35913a6bc0255dce",
+  "size": 96260608,
   "date": "2026-12-02"
 }
