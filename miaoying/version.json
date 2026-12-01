@@ -1,19 +1,19 @@
 {
-  "version": "0.2.3",
-  "notes": "v0.2.3 更新内容：\r\n· 设置页重做：存储 / 使用习惯 / 维护 / 关于 四块卡片，一眼找到要改的\r\n· 公告弹窗换成细圆角滚动条\r\n· 有新版时设置页「关于」整行高亮，显示 当前版本 → 新版本\r\n· 修：下载页「打开文件夹」总开默认目录的问题",
+  "version": "0.2.4",
+  "notes": "v0.2.4 更新内容：\r\n· 首页加载骨架改成和封面同尺寸，图出来不再跳一下\r\n· 托盘「继续观看」会跳过已看完的片，挑真正没看完的那条",
   "patch": {
     "urls": [
-      "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.3/app-0.2.3.zip",
-      "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.3/app-0.2.3.zip"
+      "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.4/app-0.2.4.zip",
+      "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.4/app-0.2.4.zip"
     ],
-    "sha256": "3e33e9bfb390e7e6048be802ab278aa4d785d59019edb041d4e1ede889368463",
-    "size": 3086826
+    "sha256": "37830cf8aca92112ea2df7ebba981f8ddef04ffff1665e78a03ea10c5eea581c",
+    "size": 3087042
   },
   "urls": [
-    "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.3/miaoying_0.2.3_setup.exe",
-    "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.3/miaoying_0.2.3_setup.exe"
+    "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.4/miaoying_0.2.4_setup.exe",
+    "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.4/miaoying_0.2.4_setup.exe"
   ],
-  "sha256": "8a603fda06d146ed8616c0186894a563476ee91287933664d207e07355392d78",
-  "size": 96264704,
+  "sha256": "b4b22523db1738730e58e83b61dfd4f160e74414c1d5eff785fade0b47eb481b",
+  "size": 96263680,
   "date": "2026-12-02"
 }
