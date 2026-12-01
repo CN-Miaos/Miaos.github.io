@@ -1,0 +1,11 @@
+{
+  "version": "0.2.1",
+  "notes": "v0.2.1 更新内容：\n· 综艺、直播回放的选集显示真实期名（如「第20261123期特别加更」），不再一律写成第 N 集\n· 新增应用内更新：检测到新版本会弹一个小窗，可以点「稍后」不强制升级\n· 修复：换集偶尔停在第 0 秒、播放页切线路后错位\n· 直播源部分电视台换了新地址",
+  "urls": [
+    "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.1/miaoying_0.2.1_setup.exe",
+    "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.1/miaoying_0.2.1_setup.exe"
+  ],
+  "sha256": "cc80fdf509e52d3757f5b75c3df958ef86d564ba06e6c408da82fca73f83d5f0",
+  "size": 96260096,
+  "date": "2026-12-02"
+}
