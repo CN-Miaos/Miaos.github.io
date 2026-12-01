@@ -1,19 +1,19 @@
 {
-  "version": "0.2.2",
-  "notes": "v0.2.2\r\n· 更新改走差量包：只下改动的那部分（约 3 MB），装完自动重启\r\n· 新增「公告」：左栏底部喇叭，随时回看每个版本改了什么\r\n· 新增源健康度本地打分：播放失败的源自动往后排\r\n· 设置页新增「复制诊断信息」，出问题一键复制给我",
+  "version": "0.2.3",
+  "notes": "v0.2.3 更新内容：\r\n· 设置页重做：存储 / 使用习惯 / 维护 / 关于 四块卡片，一眼找到要改的\r\n· 公告弹窗换成细圆角滚动条\r\n· 有新版时设置页「关于」整行高亮，显示 当前版本 → 新版本\r\n· 修：下载页「打开文件夹」总开默认目录的问题",
   "patch": {
     "urls": [
-      "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/app-0.2.2.zip",
-      "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/app-0.2.2.zip"
+      "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.3/app-0.2.3.zip",
+      "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.3/app-0.2.3.zip"
     ],
-    "sha256": "568b097f0472d47da4c507a19ea1a44eef4aa8c0b1d2347974a7abb3852e2186",
-    "size": 3086193
+    "sha256": "3e33e9bfb390e7e6048be802ab278aa4d785d59019edb041d4e1ede889368463",
+    "size": 3086826
   },
   "urls": [
-    "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/miaoying_0.2.2_setup.exe",
-    "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.2/miaoying_0.2.2_setup.exe"
+    "https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.3/miaoying_0.2.3_setup.exe",
+    "https://gh-proxy.com/https://github.com/CN-Miaos/Miaos.github.io/releases/download/v0.2.3/miaoying_0.2.3_setup.exe"
   ],
-  "sha256": "b98c228c05048522d4f20267fc8fb7a9cfee5b32414ed47e808a01846887389a",
-  "size": 96260608,
+  "sha256": "8a603fda06d146ed8616c0186894a563476ee91287933664d207e07355392d78",
+  "size": 96264704,
   "date": "2026-12-02"
 }
