@@ -1,36 +1,44 @@
 {
   "sources": [
     {
-      "name": "暴风",
-      "url": "https://bfzyapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "牛牛4K",
-      "url": "https://api.niuniuzy.me/api.php/provide/vod"
-    },
-    {
-      "name": "速播",
-      "url": "https://subocj.com/api.php/provide/vod"
+      "name": "爱坤",
+      "url": "https://ikunzyapi.com/api.php/provide/vod"
     },
     {
       "name": "红牛",
       "url": "https://www.hongniuzy2.com/api.php/provide/vod"
     },
     {
-      "name": "极速",
-      "url": "https://jszyapi.com/api.php/provide/vod"
-    },
-    {
       "name": "魔都",
       "url": "https://www.mdzyapi.com/api.php/provide/vod"
     },
     {
-      "name": "非凡",
-      "url": "https://cj.ffzyapi.com/api.php/provide/vod"
+      "name": "SD资源",
+      "url": "https://sdzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "最都",
+      "url": "https://api.zuidapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "BD资源",
+      "url": "https://api.apibdzy.com/api.php/provide/vod"
+    },
+    {
+      "name": "量子",
+      "url": "https://cj.lziapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "1080库",
+      "url": "https://api.1080zyku.com/inc/api_mac10.php"
+    },
+    {
+      "name": "无尽",
+      "url": "https://api.wujinapi.net/api.php/provide/vod"
+    },
+    {
+      "name": "索牛",
+      "url": "https://suoniapi.com/api.php/provide/vod"
     }
   ]
 }
