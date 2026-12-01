@@ -1,6 +1,14 @@
 {
   "sources": [
     {
+      "name": "无尽",
+      "url": "https://api.wujinapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "裤佬",
+      "url": "https://api.wsyzy.net/api.php/provide/vod"
+    },
+    {
       "name": "爱坤",
       "url": "https://ikunzyapi.com/api.php/provide/vod"
     },
@@ -17,8 +25,8 @@
       "url": "https://sdzyapi.com/api.php/provide/vod"
     },
     {
-      "name": "最都",
-      "url": "https://api.zuidapi.com/api.php/provide/vod"
+      "name": "暴风",
+      "url": "http://by.bfzyapi.com/api.php/provide/vod"
     },
     {
       "name": "BD资源",
@@ -27,14 +35,6 @@
     {
       "name": "量子",
       "url": "https://cj.lziapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "1080库",
-      "url": "https://api.1080zyku.com/inc/api_mac10.php"
-    },
-    {
-      "name": "无尽",
-      "url": "https://api.wujinapi.net/api.php/provide/vod"
     },
     {
       "name": "索牛",
