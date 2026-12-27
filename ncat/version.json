@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.3",
+  "latest": "0.1.4",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "追剧（替代收藏，有新集亮橙边）/ 应用内一键更新 / 分类页加载骨架 / 桥断了自动重连",
+  "notes": "播放页底栏不再一眨眼就消失（4 秒 + 鼠标停控件上不收）；追剧 / 一键更新 / 骨架屏 / 桥自愈",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.3.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.3.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.4.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.4.zip"
     ],
-    "sha256": "53b66ef3112413e6dd29f40e8bc8ade480b6d54ae835385f9b23c8f21bd821a7",
-    "size": 55581
+    "sha256": "4c7e7cbc3723e9071e275d6e031991b4f423278074886f9d622a047d31f756dc",
+    "size": 55898
   }
 }
