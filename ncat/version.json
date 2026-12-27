@@ -1,13 +1,13 @@
 {
   "latest": "0.1.7",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "播放页底栏：停手 3 秒自动收、一动就回、压控件上不收；全屏下移出底栏也是 3 秒缓冲后鼠标与底栏一起淡出；追剧 / 一键更新 / 骨架屏 / 桥自愈",
+  "notes": "分类页显示已加载数量+加载更多常显；搜索支持排序/年份/类型筛选并过滤广告卡；批量下载并发；播放底栏 3 秒自动收、一动就回、全屏平滑淡出",
   "patch": {
     "urls": [
       "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.7.zip",
       "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.7.zip"
     ],
-    "sha256": "b256b531fb778cc01be50453854e8fb1e55ea1a035ba338d89fb286183dda91f",
-    "size": 56455
+    "sha256": "4ce04b4ca7da6b8d5b13148f8a94ebb26eda56dd7b8ae949de9dac641d917d0d",
+    "size": 57792
   }
 }
