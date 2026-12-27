@@ -1,13 +1,13 @@
 {
   "latest": "0.1.7",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "播放页底栏：停手 3 秒自动收、鼠标一动就回来、指针压在控件上不收、全屏下移出底栏立即收；追剧 / 一键更新 / 骨架屏 / 桥自愈",
+  "notes": "播放页底栏：停手 3 秒自动收、一动就回、压控件上不收；全屏下移出底栏也是 3 秒缓冲后鼠标与底栏一起淡出；追剧 / 一键更新 / 骨架屏 / 桥自愈",
   "patch": {
     "urls": [
       "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.7.zip",
       "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.7.zip"
     ],
-    "sha256": "c6b5fe61c720186cbed471da637ea8c9b10686926aa6c9afe769637735762ef6",
-    "size": 56407
+    "sha256": "b256b531fb778cc01be50453854e8fb1e55ea1a035ba338d89fb286183dda91f",
+    "size": 56455
   }
 }
