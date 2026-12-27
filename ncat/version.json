@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.5",
+  "latest": "0.1.6",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "播放页底栏改成常显（只有指针离开窗口才收，不再靠计时器）；追剧 / 一键更新 / 骨架屏 / 桥自愈",
+  "notes": "播放页控制条改常驻（彻底不做自动隐藏）；追剧 / 一键更新 / 骨架屏 / 桥自愈",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.5.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.5.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.6.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.6.zip"
     ],
-    "sha256": "5b0d83263bf6f0da768a7f2f091e5b49c21d502a503d25dace09d629109f1348",
-    "size": 56010
+    "sha256": "e689bc8c08a07e6f67056a8ad1e97730b0f107a9692096463ec1f013e67aa0e1",
+    "size": 55972
   }
 }
