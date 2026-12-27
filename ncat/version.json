@@ -1,13 +1,13 @@
 {
   "latest": "0.1.7",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "分类页显示已加载数量+加载更多常显；搜索支持排序/年份/类型筛选并过滤广告卡；批量下载并发；播放底栏 3 秒自动收、一动就回、全屏平滑淡出",
+  "notes": "检查更新提速到 0.1 秒；播放页加「?」快捷键面板；分类页已加载数量；搜索排序/年份/类型筛选并过滤广告卡；批量下载并发；底栏 3 秒自动收、一动就回、全屏平滑淡出",
   "patch": {
     "urls": [
       "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.7.zip",
       "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.7.zip"
     ],
-    "sha256": "4ce04b4ca7da6b8d5b13148f8a94ebb26eda56dd7b8ae949de9dac641d917d0d",
-    "size": 57792
+    "sha256": "ea79f3e2f2f5acf7e6983e8b745dcfde5e47066b639e1b8d611efdbf730626d7",
+    "size": 58356
   }
 }
