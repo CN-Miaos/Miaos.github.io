@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.15",
+  "latest": "0.1.18",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "修「控制条看得见摸得着但不显示」：有的显卡驱动把 <video> 放到独立 overlay 平面，DOM 控件被压在视频下面——开启软件解码（关硬件视频加速）+ 控制条单独提成合成层。弹幕本来就跟随播放进度、暂停即停、拖动自动对位。",
+  "notes": "控制条恢复「喵影同款」显隐：动鼠标唤出、3.5 秒无动作淡出、指针压在控件/热区上不收、暂停和选集时不收；显影靠 backdrop-filter 强制合成，彻底解决「摸得着看不见」。弹幕设置/快捷键面板跟选集一样，点面板外收起且不会误暂停。弹幕关着就完全不去后台取（详情页也不预热）；再打开直接用已取到的整集数据，不重新拉取。弹幕源按年份+片名+集名挑，不再串到同名老剧。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.15.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.15.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.18.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.18.zip"
     ],
-    "sha256": "ae1e0282741e5ac444290646141baa8a0dbf842efacdb4c870a867d4be23197f",
-    "size": 43029428
+    "sha256": "56257361e6b092e543c5bd3c7bf92fa7f8a1b54292a64f06dae1f817ae0c4b7b",
+    "size": 43030172
   }
 }
