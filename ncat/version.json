@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.8",
+  "latest": "0.1.9",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "关闭按钮改成「退出/最小化到托盘」二次确认（设置里可改成直接退出或直接收托盘）；退出时连 Android 运行时一起关干净。首次安装不用点按钮：缺运行时自动下载，显示百分比/速度/剩余时间，任务栏也有进度条，可「放后台」（会记住），装完自动进首页；下载失败自动重试一次。韩剧/院线上新不再和剧集/电影撞内容。任务栏/托盘换成网飞猫图标（想换图标要装新的安装包，patch 换不了 exe 图标）。",
+  "notes": "修复：换剧集/换片后底部控件消失（旧播放进程退出时把新播放的控制条一起关了）。关闭按钮：退出/最小化到托盘二次确认，退出时连 Android 运行时一起关。首次安装不用点按钮：自动下载 + 百分比/速度/剩余时间 + 任务栏进度条，可放后台（会记住），装完自动进首页；下载失败自动重试一次。韩剧/院线上新不再与剧集/电影重复；任务栏与托盘换成网飞猫图标。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.8.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.8.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.9.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.9.zip"
     ],
-    "sha256": "7ec08ad7bc4d5532bf3b13224d21ff5572cc6ee4c7076bfd203776219fe344fc",
-    "size": 76856
+    "sha256": "7d8c6f6309c24496415eec441d22e76cf5e28da7e3f24f350be0253af0f2620b",
+    "size": 77008
   }
 }
