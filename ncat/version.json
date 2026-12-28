@@ -1,13 +1,13 @@
 {
   "latest": "0.1.8",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "关闭按钮改成「退出/最小化到托盘」二次确认（可在设置里改成直接退出或直接收托盘）；退出时连 Android 运行时一起关干净；最小化到托盘后台继续跑，再打开秒回。首次安装不用再点按钮：缺运行时会自动下载，显示百分比/速度/剩余时间，可「放后台」，装完自动进首页。韩剧/院线上新不再和剧集/电影撞内容（韩剧=剧集·类型韩剧，院线上新=电影·最新）。任务栏/托盘换成网飞猫图标（想换图标要装新的安装包，patch 换不了 exe 图标）。",
+  "notes": "关闭按钮改成「退出/最小化到托盘」二次确认（设置里可改成直接退出或直接收托盘）；退出时连 Android 运行时一起关干净。首次安装不用点按钮：缺运行时自动下载，显示百分比/速度/剩余时间，任务栏也有进度条，可「放后台」（会记住），装完自动进首页；下载失败自动重试一次。韩剧/院线上新不再和剧集/电影撞内容。任务栏/托盘换成网飞猫图标（想换图标要装新的安装包，patch 换不了 exe 图标）。",
   "patch": {
     "urls": [
       "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.8.zip",
       "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.8.zip"
     ],
-    "sha256": "a30c1416832818e89ee9ab120d4ad61d4c99875a658ca4cb62702284e8e28927",
-    "size": 76145
+    "sha256": "7ec08ad7bc4d5532bf3b13224d21ff5572cc6ee4c7076bfd203776219fe344fc",
+    "size": 76856
   }
 }
