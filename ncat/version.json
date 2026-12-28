@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.12",
+  "latest": "0.1.13",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "弹幕彻底换成喵影同款：随包带本机弹幕服务，按片名+集名跨十几个源找弹幕（优酷/爱奇艺/腾讯等），一条片子实测 2800+ 条覆盖整集；控制条上是「弹幕开/关」按钮 + ⚙ 设置抽屉（透明度/显示区域/防重叠同轨道不撞车）。进详情页就会提前预热弹幕，点播放即现成（首次约 30 秒）。另含 0.1.11 的控制条热区、换剧控件修复、关闭二次确认等。",
+  "notes": "弹幕照搬喵影：随包带本机弹幕服务，按「片名+集名」跨十几个源找弹幕，一条片子实测 2800+ 条覆盖整集；控制条上「弹幕开/关」+ ⚙ 抽屉（透明度 / 显示区域 / 防重叠同轨道不撞车），进详情页自动预热。修：换集后视频卡在 0 秒不自动播（src 切换把 play 打断）；换集后弹幕不重拉。另含 0.1.11/12 的控制条热区、换剧控件修复、关闭二次确认。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.12.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.12.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.13.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.13.zip"
     ],
-    "sha256": "95366fc73cb61696f3b3b222de586ee6345969ed64ad92119cdc7d2e40b4e6cd",
-    "size": 43028009
+    "sha256": "ef8327539a54c27e21cff11931316481c9558c0ac24b0deecae7c5cbf48db79d",
+    "size": 43028130
   }
 }
