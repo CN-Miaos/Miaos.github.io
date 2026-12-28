@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.9",
+  "latest": "0.1.10",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "修复：换剧集/换片后底部控件消失（旧播放进程退出时把新播放的控制条一起关了）。关闭按钮：退出/最小化到托盘二次确认，退出时连 Android 运行时一起关。首次安装不用点按钮：自动下载 + 百分比/速度/剩余时间 + 任务栏进度条，可放后台（会记住），装完自动进首页；下载失败自动重试一次。韩剧/院线上新不再与剧集/电影重复；任务栏与托盘换成网飞猫图标。",
+  "notes": "播放页控件修复：窗口模式不再自动隐藏控制条（之前看剧不动鼠标 3 秒就消失，看着像 bug），全屏仍保留「3 秒自动收 + 指针移到控制条就回来」。另修复换剧/换集后控件消失（旧播放进程退出误关新控制条）。关闭按钮二次确认、退出连 Android 运行时一起关；首次安装自动下载 + 进度/速度/剩余时间 + 任务栏进度条、可放后台，装完自动进首页。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.9.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.9.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.10.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.10.zip"
     ],
-    "sha256": "7d8c6f6309c24496415eec441d22e76cf5e28da7e3f24f350be0253af0f2620b",
-    "size": 77008
+    "sha256": "d760a79c5ff57d3e1f8f46ecf1aff902a040e4fcaf0f1bb30115bee736a1e92e",
+    "size": 77150
   }
 }
