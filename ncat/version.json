@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.10",
+  "latest": "0.1.11",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "播放页控件修复：窗口模式不再自动隐藏控制条（之前看剧不动鼠标 3 秒就消失，看着像 bug），全屏仍保留「3 秒自动收 + 指针移到控制条就回来」。另修复换剧/换集后控件消失（旧播放进程退出误关新控制条）。关闭按钮二次确认、退出连 Android 运行时一起关；首次安装自动下载 + 进度/速度/剩余时间 + 任务栏进度条、可放后台，装完自动进首页。",
+  "notes": "新增弹幕：播放页控制条里有「弹」开关，跟着进度飘，记住开关状态（首次升级会自动重装一次核心 APK，多花十几秒）。控制条改成喵影同款：整窗任意位置动鼠标都能唤出，指针停在底部 120px 内不会自动收，移开 3.5 秒才淡出。另含：换剧控件消失修复、关闭按钮二次确认、首次安装自动下载+进度、韩剧/院线上新去重、任务栏图标。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.10.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.10.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.11.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.11.zip"
     ],
-    "sha256": "d760a79c5ff57d3e1f8f46ecf1aff902a040e4fcaf0f1bb30115bee736a1e92e",
-    "size": 77150
+    "sha256": "796670d92902a97e1e764cd2a41e031eb578ff155e399c888da497d4ff60a117",
+    "size": 21356538
   }
 }
