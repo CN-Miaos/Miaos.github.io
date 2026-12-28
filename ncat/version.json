@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.11",
+  "latest": "0.1.12",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "新增弹幕：播放页控制条里有「弹」开关，跟着进度飘，记住开关状态（首次升级会自动重装一次核心 APK，多花十几秒）。控制条改成喵影同款：整窗任意位置动鼠标都能唤出，指针停在底部 120px 内不会自动收，移开 3.5 秒才淡出。另含：换剧控件消失修复、关闭按钮二次确认、首次安装自动下载+进度、韩剧/院线上新去重、任务栏图标。",
+  "notes": "弹幕彻底换成喵影同款：随包带本机弹幕服务，按片名+集名跨十几个源找弹幕（优酷/爱奇艺/腾讯等），一条片子实测 2800+ 条覆盖整集；控制条上是「弹幕开/关」按钮 + ⚙ 设置抽屉（透明度/显示区域/防重叠同轨道不撞车）。进详情页就会提前预热弹幕，点播放即现成（首次约 30 秒）。另含 0.1.11 的控制条热区、换剧控件修复、关闭二次确认等。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.11.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.11.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.12.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.12.zip"
     ],
-    "sha256": "796670d92902a97e1e764cd2a41e031eb578ff155e399c888da497d4ff60a117",
-    "size": 21356538
+    "sha256": "95366fc73cb61696f3b3b222de586ee6345969ed64ad92119cdc7d2e40b4e6cd",
+    "size": 43028009
   }
 }
