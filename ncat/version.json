@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.13",
+  "latest": "0.1.14",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "弹幕照搬喵影：随包带本机弹幕服务，按「片名+集名」跨十几个源找弹幕，一条片子实测 2800+ 条覆盖整集；控制条上「弹幕开/关」+ ⚙ 抽屉（透明度 / 显示区域 / 防重叠同轨道不撞车），进详情页自动预热。修：换集后视频卡在 0 秒不自动播（src 切换把 play 打断）；换集后弹幕不重拉。另含 0.1.11/12 的控制条热区、换剧控件修复、关闭二次确认。",
+  "notes": "弹幕源改成按「年份+片名+集名」挑选：之前直接取第一个候选，新聊斋(2026) 被贴上了 2005 版《新聊斋志异》的 1.4 万条老弹幕（2019 年打卡那种），现在年份对不上的一律不贴，宁可没弹幕。修：弹幕按钮点了报错（残留旧处理器）、点弹幕设置面板会误暂停、控制条自动收时按指针真实位置判断。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.13.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.13.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.14.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.14.zip"
     ],
-    "sha256": "ef8327539a54c27e21cff11931316481c9558c0ac24b0deecae7c5cbf48db79d",
-    "size": 43028130
+    "sha256": "cf105bb1742eb369d15c2d02b5d9f613b422d740767bfedfb4524b809c32988d",
+    "size": 43028826
   }
 }
