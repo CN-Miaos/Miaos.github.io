@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.14",
+  "latest": "0.1.15",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "弹幕源改成按「年份+片名+集名」挑选：之前直接取第一个候选，新聊斋(2026) 被贴上了 2005 版《新聊斋志异》的 1.4 万条老弹幕（2019 年打卡那种），现在年份对不上的一律不贴，宁可没弹幕。修：弹幕按钮点了报错（残留旧处理器）、点弹幕设置面板会误暂停、控制条自动收时按指针真实位置判断。",
+  "notes": "修「控制条看得见摸得着但不显示」：有的显卡驱动把 <video> 放到独立 overlay 平面，DOM 控件被压在视频下面——开启软件解码（关硬件视频加速）+ 控制条单独提成合成层。弹幕本来就跟随播放进度、暂停即停、拖动自动对位。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.14.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.14.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.15.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.15.zip"
     ],
-    "sha256": "cf105bb1742eb369d15c2d02b5d9f613b422d740767bfedfb4524b809c32988d",
-    "size": 43028826
+    "sha256": "ae1e0282741e5ac444290646141baa8a0dbf842efacdb4c870a867d4be23197f",
+    "size": 43029428
   }
 }
