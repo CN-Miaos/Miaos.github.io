@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.19",
+  "latest": "0.1.20",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "新增自动连播（照喵影）：一集播完右下角弹出「即将播放 第N集 · 3 秒后自动播放」，可点取消；最后一集提示「已经是最后一集了」。连播换集后弹幕/进度/选集都会跟着走。",
+  "notes": "连播改成最后 3 秒开始倒数（跟着播放进度走，暂停就停），一播完立刻切下一集，不再干等 3 秒黑屏；提示条上的「取消」只对当前这一集生效。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.19.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.19.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.20.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.20.zip"
     ],
-    "sha256": "d5f9119189324fa47ccea6daed2b68bc36e0c1a6b5a48547c8b82c5cfd739e7c",
-    "size": 43030791
+    "sha256": "37ee42ff47a2fc35cacfc7b28cfde6d600532f6782d64e2adbfe1a11f8ba2afe",
+    "size": 43030940
   }
 }
