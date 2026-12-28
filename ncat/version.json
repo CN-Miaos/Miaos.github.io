@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.7",
+  "latest": "0.1.8",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "检查更新提速到 0.1 秒；播放页加「?」快捷键面板；分类页已加载数量；搜索排序/年份/类型筛选并过滤广告卡；批量下载并发；底栏 3 秒自动收、一动就回、全屏平滑淡出",
+  "notes": "关闭按钮改成「退出/最小化到托盘」二次确认（可在设置里改成直接退出或直接收托盘）；退出时连 Android 运行时一起关干净；最小化到托盘后台继续跑，再打开秒回。首次安装不用再点按钮：缺运行时会自动下载，显示百分比/速度/剩余时间，可「放后台」，装完自动进首页。韩剧/院线上新不再和剧集/电影撞内容（韩剧=剧集·类型韩剧，院线上新=电影·最新）。任务栏/托盘换成网飞猫图标（想换图标要装新的安装包，patch 换不了 exe 图标）。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.7.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.7.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.8.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.8.zip"
     ],
-    "sha256": "ea79f3e2f2f5acf7e6983e8b745dcfde5e47066b639e1b8d611efdbf730626d7",
-    "size": 58356
+    "sha256": "2652a82fecf2b4547b9aa015012ab9ab3227e13410a3b1ee5720c8b30df9e8f0",
+    "size": 76022
   }
 }
