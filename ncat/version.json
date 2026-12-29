@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.20",
+  "latest": "0.1.22",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "连播改成最后 3 秒开始倒数（跟着播放进度走，暂停就停），一播完立刻切下一集，不再干等 3 秒黑屏；提示条上的「取消」只对当前这一集生效。",
+  "notes": "针对「部分剧控制条看不见」：关掉 GPU 合成（disableHardwareAcceleration + 关硬件视频解码），并撤掉之前那些 backdrop-filter/translateZ 试验，改成播放层常驻一个 2px 动画逼合成器每帧重画 DOM。其余功能不变。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.20.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.20.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.22.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.22.zip"
     ],
-    "sha256": "37ee42ff47a2fc35cacfc7b28cfde6d600532f6782d64e2adbfe1a11f8ba2afe",
-    "size": 43030940
+    "sha256": "746955470deabd1941ea736e4f994acab1bcf18ee85610932f06ee524516a216",
+    "size": 43031217
   }
 }
