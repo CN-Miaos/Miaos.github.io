@@ -1,13 +1,13 @@
 {
-  "latest": "0.1.22",
+  "latest": "0.1.23",
   "url": "https://share.feijipan.com/s/ZAgmtxXG",
-  "notes": "针对「部分剧控制条看不见」：关掉 GPU 合成（disableHardwareAcceleration + 关硬件视频解码），并撤掉之前那些 backdrop-filter/translateZ 试验，改成播放层常驻一个 2px 动画逼合成器每帧重画 DOM。其余功能不变。",
+  "notes": "自动隐藏对齐喵影：只有真的动鼠标才唤出，3.5 秒无动作淡出；去掉窗口获得焦点/滚轮/按键也召回（这就是「隐藏又出现」的来源）。控制条显影修复保留（关 GPU 合成 + 播放层常驻动画）。",
   "patch": {
     "urls": [
-      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.22.zip",
-      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.22.zip"
+      "https://raw.githubusercontent.com/CN-Miaos/Miaos.github.io/refs/heads/master/ncat/patch-0.1.23.zip",
+      "https://cdn.jsdelivr.net/gh/CN-Miaos/Miaos.github.io@master/ncat/patch-0.1.23.zip"
     ],
-    "sha256": "746955470deabd1941ea736e4f994acab1bcf18ee85610932f06ee524516a216",
-    "size": 43031217
+    "sha256": "844a862f593caf4165358bc589bb15daea571bfb7188175025dfa141b921bfc5",
+    "size": 43031295
   }
 }
